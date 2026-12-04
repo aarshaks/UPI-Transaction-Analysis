@@ -3,9 +3,7 @@
 ## Project Overview
 This project focuses on analyzing UPI transaction data across multiple payment applications to understand transaction trends, payment patterns, and customer behavior. An interactive Excel dashboard was created to monitor key performance indicators and generate meaningful insights.
 
-## Dashboard Preview
-<!-- Add your dashboard screenshot here -->
-![UPI Transaction Analysis Dashboard](dashboard.png)
+
 
 ## Key Performance Indicators (KPIs)
 - Total Transactions
